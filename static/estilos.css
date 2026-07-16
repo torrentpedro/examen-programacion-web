@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    padding:0;
+    background:#ececec;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor{
+    width:320px;
+    margin:80px auto;
+    display:flex;
+    justify-content:space-between;
+}
+
+.boton{
+    width:120px;
+    height:110px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+    color:white;
+
+    font-size:22px;
+    font-weight:bold;
+
+    box-shadow:2px 2px 6px gray;
+}
+
+.boton1{
+    background:#c000c0;
+}
+
+.boton2{
+    background:#8bd116;
+}
+
+.boton:hover{
+    transform:scale(1.05);
+}
+
+.formulario{
+
+    width:650px;
+
+    margin:40px auto;
+
+    background:white;
+
+    border:1px solid #ccc;
+
+    padding:20px;
+
+}
+
+.formulario h1{
+
+    text-align:center;
+
+    color:#2d3748;
+
+}
+
+.formulario label{
+
+    display:block;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    margin-bottom:10px;
+
+}
+
+.formulario input{
+
+    width:100%;
+
+    padding:10px;
+
+    box-sizing:border-box;
+
+}
+
+.centro{
+
+    text-align:center;
+
+    margin-top:25px;
+
+}
+
+.centro button{
+    width:120px;
+    padding:10px;
+    background-color:#2196F3;
+    color:white;
+    border:none;
+    border-radius:4px;
+    font-size:15px;
+    cursor:pointer;
+    font-weight:bold;   /* Opcional */
+}
+
+.centro button:hover{
+    background-color:#1976D2;
+}
+.formulario p{
+
+    font-size:20px;
+
+}
